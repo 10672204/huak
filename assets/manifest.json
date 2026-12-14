@@ -1,0 +1,18 @@
+{
+  "camera": "./assets/camera.webp",
+  "camera-3x": "./assets/camera-3x.webp",
+  "bottle": "./assets/bottle.webp",
+  "bottle-3x": "./assets/bottle-3x.webp",
+  "recycled": "./assets/recycled.webp",
+  "inside": "./assets/inside.webp",
+  "maker": "./assets/maker.webp",
+  "crag": "./assets/crag.webp",
+  "trail": "./assets/trail.webp",
+  "excuse": "./assets/excuse.webp",
+  "send": "./assets/send.webp",
+  "grass": "./assets/grass.webp",
+  "outdoor": "./assets/outdoor.webp",
+  "crew": "./assets/crew.webp",
+  "headphones": "./assets/headphones.png",
+  "headphones-3x": "./assets/headphones.png"
+}
